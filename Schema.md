@@ -2,7 +2,7 @@ BROILED
 
 User
 
-| column name | data type | details |
+| `Column Name` | `Data Type` | `Details` |
 |------------ | --------- | -------- |
 |id           | integer   | not null, primary key |
 |username     | string    | not null, indexed, unique |
@@ -11,7 +11,7 @@ User
 
 Listing
 
-| column name | data type | details |
+| `Column Name` | `Data Type` | `Details` |
 |------------ | --------- | -------- |
 |id           | integer   | not null, primary key |
 |title        | string    | not null, indexed |
@@ -21,7 +21,7 @@ Listing
 
 Comment
 
-| column name | data type | details |
+| `Column Name` | `Data Type` | `Details` |
 |------------ | --------- | -------- |
 |id           | integer   | not null, primary key |
 |body         | string    | not null |
