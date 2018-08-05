@@ -1,4 +1,4 @@
-# "Project: Resaled (a clone of Grailed: https://www.grailed.com)
+# Resaled (a clone of Grailed: https://www.grailed.com)
 
 ### KEY FEATURE SET:
 
