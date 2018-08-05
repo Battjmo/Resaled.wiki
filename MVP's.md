@@ -1,4 +1,4 @@
-# Resaled (a clone of Grailed: https://www.grailed.com)
+# Resaled: A Clone of Grailed: https://www.grailed.com
 
 ### KEY FEATURE SET:
 
