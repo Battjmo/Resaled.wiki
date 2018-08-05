@@ -6,17 +6,17 @@
       id: 1
       username: "RogerDaltrey",
       email: "teenageWasteland@who.co.uk",
-      listingIds: [1,3],
-      commentIds: [1]
       imageUrl: https://upload.wikimedia.org/wikipedia/en/thumb/9/94/Roger_daltrey_solo_cover.jpg/220px-Roger_daltrey_solo_cover.jpg
+      password_digest: "DLSKHFPIOU",
+      session_token: "3458790wefghouis"
     }
     2: {
       id: 2
       username: "GregAllman"
       email: "iheartmelissa@allmanbros.com"
-      listingIds: [2],
-      commentIds: [2]
       imageUrl: https://upload.wikimedia.org/wikipedia/commons/thumb/6/6f/Gregg_Allman_1975.JPG/220px-Gregg_Allman_1975.JPG
+      password_digest: "vno249875",
+      session_token: "13409587ghadfgnj"
     }
   },
   Listings: {
@@ -50,6 +50,18 @@
       size: "S",
       imageUrl: https://img.ltwebstatic.com/images2_pi/2018/06/06/15282551462638313637_thumbnail_1200x.webp
     }
+  },
+  Likes: {
+      1: {
+        id: 1,
+        user_id: 1,
+        listing_id: 2
+      }
+      2: {
+        id: 2,
+        user_id: 2,
+        listing_id: 1
+      }
   },
   Comments: {
       1: {
