@@ -63,20 +63,6 @@
         listing_id: 1
       }
   },
-  Comments: {
-      1: {
-      id: 1,
-      userId: 1,
-      listingId: 2,
-      body: "Go back to the farm ya damn hippie."
-      }
-      2: {
-      id: 2,
-      userId: 2,
-      listingId: 3,
-      body: "Seriously, who the hell wears a kerchief?"
-    }
-  },
   ui: {
     login: modal
   },
