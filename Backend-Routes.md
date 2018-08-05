@@ -20,4 +20,4 @@
 
 ### likes
 -POST /api/listings/:id/likes - like a listing
--DELTE /api/listings/:id/likes - unlike a listing
+-DELETE /api/listings/:id/likes - unlike a listing
