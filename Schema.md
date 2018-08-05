@@ -32,12 +32,3 @@
 | id          | integer   | not null, primary key |
 | user_id     | integer   | not null, indexed |
 | listing_id  | integer   | not null, indexed |
-
-## Comment
-
-| `Column Name` | `Data Type` | `Details` |
-|------------ | --------- | -------- |
-|id           | integer   | not null, primary key |
-|body         | string    | not null |
-|userid       | integer   | not null, indexed |
-|listingid    | integer   |not null, indexed |
