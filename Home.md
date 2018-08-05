@@ -1,3 +1,3 @@
 Welcome to Resaled!
 
-[MVP List](../GrailedClone/wiki/Backend-Routes)
+[MVP List](../wiki/Backend-Routes)
