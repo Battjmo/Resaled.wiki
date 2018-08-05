@@ -1,4 +1,13 @@
-# Resaled: A Clone of Grailed: https://www.grailed.com
+THEME LIST
+
+1. ROYALED : ROYAL PEOPLE'S STUFF
+2. SAILED : BOATS
+3. BROILED: MEATS
+4. FAILED: EPIC THINGS IT WOULD BE IMPOSSIBLE TO SELL
+5. ARCHIVED: HISTORICAL PIECES
+
+
+# "Project: Resaled (a clone of Grailed: https://www.grailed.com)
 
 ### KEY FEATURE SET:
 
@@ -23,8 +32,7 @@
 5. **Search (1 day)** -[ ]
   - Giant search bar in the header allows users to search for listings or users by title, brand, price, or type of listings.
 
-6. **Comments & Likes (2 days)**
-  - Registered users can leave comments on listings.
+6. **Likes (2 days)**
   - Registered users can like listings. A like counter will appear on the listing's show page.
 
 7. **Readme (.5 days)**
@@ -33,10 +41,10 @@
 
 ### BONUS:
 
-Users can follow listings to watch for price drops, giving them a seperate list they can view on their own profile page.
+- Users can leave comments on listings, which appear on the listing show page.
 
-An editorial section with content from the site's overlord (me).
+- An editorial section with content from the site's overlord (me).
 
-Curated collections of items made by the site's large staff (me) or other users.
+- Curated collections of items made by the site's large staff (me) or other users.
 
-Endless scrolling
+- Endless scrolling
