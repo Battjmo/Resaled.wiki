@@ -1,6 +1,6 @@
-### RESALED
+# RESALED
 
-User
+## User
 
 | `Column Name` | `Data Type` | `Details` |
 |------------ | --------- | -------- |
@@ -11,7 +11,7 @@ User
 |password_digest | string | not null |
 |session_token | string   | not null, indexed, unique |
 
-Listing
+## Listing
 
 | `Column Name` | `Data Type` | `Details` |
 |------------ | --------- | -------- |
@@ -25,7 +25,7 @@ Listing
 |description  | string    | not null          |
 |photo_urls   | string    |                   |
 
-Likes
+## Likes
 
 | `Column Name` | `Data Type` | `Details` |
 |------------ | --------- | -------- |
@@ -33,7 +33,7 @@ Likes
 | user_id     | integer   | not null, indexed |
 | listing_id  | integer   | not null, indexed |
 
-Comment
+## Comment
 
 | `Column Name` | `Data Type` | `Details` |
 |------------ | --------- | -------- |
