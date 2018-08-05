@@ -7,17 +7,38 @@ THEME LIST
 5. ARCHIVED: HISTORICAL PIECES
 
 
-"Project: Resaled (a clone of Grailed: https://www.grailed.com)
+# "Project: Resaled (a clone of Grailed: https://www.grailed.com)
 
-KEY FEATURE SET:
+### KEY FEATURE SET:
 
-1. Users can create an account and CRUD items for sale that won't sell anywhere else (I'm envisioning old floss, a single ravioli, a burned out light bulb, a chunk of concrete, etc.).
+1. **Hosting on Heroku (.5 days)** - [ ]
 
-2. A list of all of their listings will appear on their user profile.
+2. **User Authentication (2 days)** - [ ]
+  - Users can sign up, sign into their account, and sign out. Demo account also available.
+  - Users cannot create listings, view their profile page (which contains ), or purchase items without an account.
 
-3. Users may click on a listing either on the index page (which has all the listings) or a user's page to see detailed info and large photos for the listing, and use a button thereon to purchase it.
+3. **Listings (2 days)** - [ ]
+  - Logged in users can create listings.
+  - Users (logged in or no) can view a list of all listings on the index page.
+  - Logged in users can edit their existing listings.
+  - Listings can have collections of photos on their show page and other rich data: size, brand, price, type of clothing.  
+  - Logged in users may click a button to purchase listings.
 
-4. users can search both for items (by name or category) or other users.
+4. **Dashboard and Profile (2 days)** - [ ]
+  - Any user may view an index page of all listings.
+  - Logged in users have a profile page show all of their listings.
+  - Any user may view the profile pages of other users.
+
+5. **Search (1 day)** -[ ]
+  - Giant search bar in the header allows users to search for listings or users by title, brand, price, or type of listings.
+
+6. **Comments & Likes (2 days)**
+  - Registered users can leave comments on listings.
+  - Registered users can like listings. A like counter will appear on the listing's show page.
+
+7. **Readme (.5 days)**
+
+
 
 BONUS:
 
