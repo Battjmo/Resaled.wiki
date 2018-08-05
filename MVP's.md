@@ -31,7 +31,7 @@
 
 
 
-BONUS:
+### BONUS:
 
 Users can follow listings to watch for price drops, giving them a seperate list they can view on their own profile page.
 
