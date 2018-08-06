@@ -5,5 +5,6 @@ Welcome to Resaled!
 - [Schema](../wiki/Schema)
 - [Backend Routes](../wiki/Backend-Routes)
 - [Frontend Routes](../wiki/Frontend-Routes)
+- [LIVE!](#)
 
 
