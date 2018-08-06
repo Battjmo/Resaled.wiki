@@ -6,6 +6,7 @@
 ## API ENDPOINTS
 ### users
 - GET /api/users - return user information with their listings, used for search and profile pages
+- POST /api/users - Sign Up
 
 ### session
 - POST /api/session - login
