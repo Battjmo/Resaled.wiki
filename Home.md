@@ -1,4 +1,4 @@
-Welcome to Resaled! [Check it out Live!](#)
+Welcome to Resaled! [Check it out Live!](https://resaled.herokuapp.com/#/)
 
 - [MVP List](../wiki/MVP's)
 - [Sample State](../wiki/Sample-State)
