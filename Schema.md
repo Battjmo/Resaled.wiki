@@ -6,7 +6,10 @@
 |------------ | --------- | -------- |
 |`id`           | integer   | not null, primary key, indexed |
 |`username`     | string    | not null, indexed, unique |
-|`email`        | string    | not null                |
+|`email`        | string    |               |
+|`height`        | string    |               |
+|`weight`        | string    |               |
+|`country`        | string    |               |
 |`password_digest` | string | not null |
 |`session_token` | string   | not null, indexed, unique |
 
@@ -28,16 +31,3 @@
 
 - user_id references users
 - indices on user_id, title, price, size, type, brand
-
-## `Likes`
-
-| **Column Name** | **Data Type** | **Detail** |
-|------------ | --------- | -------- |
-| `id`          | integer   | not null, primary key |
-| `user_id`     | integer   | not null, indexed, foreign key |
-| `listing_id`  | integer   | not null, indexed, foreign key|
-
-- user_id references users
-- listing_id references listings
-- index on [listing_id, :user_id], unique: true
-- index on :user_id, unique: true
