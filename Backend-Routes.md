@@ -7,6 +7,7 @@
 ### users
 - `GET /api/users` - return user information with their listings, used for search and profile pages
 - `POST /api/users` - Sign Up
+- `PATCH /api/users/id` - Edit User
 
 ### session
 - `POST /api/session` - login
