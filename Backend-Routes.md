@@ -18,7 +18,3 @@
 - `POST /api/listings` - create a listing
 - `PATCH /api/listings/:id` - edit a listing
 - `DELETE /api/listings/:id` - delete a listing
-
-### likes
-- `POST /api/listings/:id/likes` - like a listing
-- `DELETE /api/listings/:id/likes` - unlike a listing
